@@ -7,10 +7,10 @@
     "intervalMs": 15000,
     "transitionMs": 1000,
     "images": [
-      "homepage/images/93a2d4e3b4eb122d8ceddff22a7ba69d8a488c1dc2aef43ef55c1d6298feb32c.webp",
-      "homepage/images/76c4879a37fb8793366ec7211798bbe0313562b44aae41d6de847495d4b32766.webp",
-      "homepage/images/d4883c79993847be765d2959cadcb5a2d3256fb906c17a1c55738bedb251ba60.webp",
-      "homepage/images/8070ca0d0bd3711c7d849cec1b6ccafb3051902f34a0f2bb0b810d717d4153fb.webp"
+      "homepage/images/1.webp",
+      "homepage/images/8.webp",
+      "homepage/images/9.webp",
+      "homepage/images/7.webp"
     ]
   },
   "items": [
@@ -21,7 +21,7 @@
       "y": 0,
       "w": 1000,
       "h": 410,
-      "image": "homepage/images/93a2d4e3b4eb122d8ceddff22a7ba69d8a488c1dc2aef43ef55c1d6298feb32c.webp"
+      "image": "homepage/images/1.webp"
     },
     {
       "id": "logo",
@@ -30,7 +30,7 @@
       "y": 35,
       "w": 300,
       "h": 110,
-      "image": "homepage/images/085672a1d754551bbad8fdd5c901c76f37355080d0a3b599aac6204fbc0574af.webp"
+      "image": "homepage/images/2.webp"
     },
     {
       "id": "intro",
@@ -86,7 +86,7 @@
       "y": 425,
       "w": 244,
       "h": 225,
-      "image": "homepage/images/16581c637abc1b40ff6ce2694e09638afb0e4b9142ca6efc3ed873f774494c4c.webp",
+      "image": "homepage/images/3.webp",
       "vi": "Tăng trưởng x3",
       "en": "3x growth rate",
       "font": 19
@@ -98,7 +98,7 @@
       "y": 425,
       "w": 244,
       "h": 225,
-      "image": "homepage/images/7aaf7011d1eb5cf253ff2d07b5e5098e2d4136765ee9c67df0c1aea42b7e1171.webp",
+      "image": "homepage/images/4.webp",
       "vi": "Cộng đồng năng động",
       "en": "Active community",
       "font": 19
@@ -110,7 +110,7 @@
       "y": 425,
       "w": 244,
       "h": 225,
-      "image": "homepage/images/6b3bda51001a380476bfd2eb2df23d9dda8c0b559ff0b6bf0b9a181420141fa3.webp",
+      "image": "homepage/images/5.webp",
       "vi": "Sinh tồn thuần túy",
       "en": "Pure survival",
       "font": 19
@@ -122,7 +122,7 @@
       "y": 425,
       "w": 244,
       "h": 225,
-      "image": "homepage/images/a127affd53b7b3b8a2b78be1659072abbb54145783d3df57d1148a9d26d691fe.webp",
+      "image": "homepage/images/6.webp",
       "vi": "Máy chủ Việt Nam",
       "en": "Vietnam-based server",
       "font": 19
