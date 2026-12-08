@@ -8,8 +8,8 @@
     "transitionMs": 1000,
     "images": [
       "homepage/images/1.webp",
-      "homepage/images/9.webp",
       "homepage/images/8.webp",
+      "homepage/images/9.webp",
       "homepage/images/7.webp"
     ]
   },
@@ -82,7 +82,7 @@
     {
       "id": "news1",
       "type": "image",
-      "x": 0,
+      "x": 6,
       "y": 425,
       "w": 244,
       "h": 225,
@@ -94,7 +94,7 @@
     {
       "id": "news2",
       "type": "image",
-      "x": 252,
+      "x": 256,
       "y": 425,
       "w": 244,
       "h": 225,
