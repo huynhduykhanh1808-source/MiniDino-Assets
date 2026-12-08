@@ -3,14 +3,11 @@
   "width": 1000,
   "height": 650,
   "slideshow": {
-    "mode": "dynamic",
+    "mode": "static",
     "intervalMs": 15000,
     "transitionMs": 1000,
     "images": [
-      "homepage/images/1.webp",
-      "homepage/images/8.webp",
-      "homepage/images/9.webp",
-      "homepage/images/7.webp"
+      "homepage/images/1.webp"
     ]
   },
   "items": [
@@ -125,7 +122,8 @@
       "image": "homepage/images/6.webp",
       "vi": "Máy chủ Việt Nam",
       "en": "Vietnam-based server",
-      "font": 19
+      "font": 19,
+      "italic": false
     }
   ],
   "storage": {
