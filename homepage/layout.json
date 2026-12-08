@@ -3,11 +3,14 @@
   "width": 1000,
   "height": 650,
   "slideshow": {
-    "mode": "static",
+    "mode": "dynamic",
     "intervalMs": 15000,
     "transitionMs": 1000,
     "images": [
-      "homepage/images/1.webp"
+      "homepage/images/1.webp",
+      "homepage/images/9.webp",
+      "homepage/images/8.webp",
+      "homepage/images/7.webp"
     ]
   },
   "items": [
@@ -33,7 +36,7 @@
       "id": "intro",
       "type": "text",
       "x": 32,
-      "y": 155,
+      "y": 160,
       "w": 400,
       "h": 90,
       "vi": "Máy chủ cộng đồng The Isle",
