@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "width": 1000,
+  "height": 650,
+  "slideshow": {
+    "mode": "dynamic",
+    "intervalMs": 15000,
+    "transitionMs": 1000,
+    "images": [
+      "homepage/images/93a2d4e3b4eb122d8ceddff22a7ba69d8a488c1dc2aef43ef55c1d6298feb32c.webp",
+      "homepage/images/76c4879a37fb8793366ec7211798bbe0313562b44aae41d6de847495d4b32766.webp",
+      "homepage/images/d4883c79993847be765d2959cadcb5a2d3256fb906c17a1c55738bedb251ba60.webp",
+      "homepage/images/8070ca0d0bd3711c7d849cec1b6ccafb3051902f34a0f2bb0b810d717d4153fb.webp"
+    ]
+  },
+  "items": [
+    {
+      "id": "hero",
+      "type": "hero",
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 410,
+      "image": "homepage/images/93a2d4e3b4eb122d8ceddff22a7ba69d8a488c1dc2aef43ef55c1d6298feb32c.webp"
+    },
+    {
+      "id": "logo",
+      "type": "logo",
+      "x": 28,
+      "y": 35,
+      "w": 300,
+      "h": 110,
+      "image": "homepage/images/085672a1d754551bbad8fdd5c901c76f37355080d0a3b599aac6204fbc0574af.webp"
+    },
+    {
+      "id": "intro",
+      "type": "text",
+      "x": 32,
+      "y": 155,
+      "w": 400,
+      "h": 90,
+      "vi": "Máy chủ cộng đồng The Isle",
+      "en": "The Isle Community Server",
+      "font": 26
+    },
+    {
+      "id": "play",
+      "type": "action",
+      "x": 32,
+      "y": 280,
+      "w": 168,
+      "h": 56,
+      "vi": "Chơi ngay",
+      "en": "Play Now",
+      "color": "#f57532",
+      "font": 20
+    },
+    {
+      "id": "discord",
+      "type": "action",
+      "x": 210,
+      "y": 280,
+      "w": 145,
+      "h": 56,
+      "vi": "Discord",
+      "en": "Discord",
+      "color": "#5865f2",
+      "font": 20
+    },
+    {
+      "id": "website",
+      "type": "action",
+      "x": 365,
+      "y": 280,
+      "w": 145,
+      "h": 56,
+      "vi": "Website",
+      "en": "Website",
+      "color": "#244d38",
+      "font": 20
+    },
+    {
+      "id": "news1",
+      "type": "image",
+      "x": 0,
+      "y": 425,
+      "w": 244,
+      "h": 225,
+      "image": "homepage/images/16581c637abc1b40ff6ce2694e09638afb0e4b9142ca6efc3ed873f774494c4c.webp",
+      "vi": "Tăng trưởng x3",
+      "en": "3x growth rate",
+      "font": 19
+    },
+    {
+      "id": "news2",
+      "type": "image",
+      "x": 252,
+      "y": 425,
+      "w": 244,
+      "h": 225,
+      "image": "homepage/images/7aaf7011d1eb5cf253ff2d07b5e5098e2d4136765ee9c67df0c1aea42b7e1171.webp",
+      "vi": "Cộng đồng năng động",
+      "en": "Active community",
+      "font": 19
+    },
+    {
+      "id": "news3",
+      "type": "image",
+      "x": 504,
+      "y": 425,
+      "w": 244,
+      "h": 225,
+      "image": "homepage/images/6b3bda51001a380476bfd2eb2df23d9dda8c0b559ff0b6bf0b9a181420141fa3.webp",
+      "vi": "Sinh tồn thuần túy",
+      "en": "Pure survival",
+      "font": 19
+    },
+    {
+      "id": "news4",
+      "type": "image",
+      "x": 756,
+      "y": 425,
+      "w": 244,
+      "h": 225,
+      "image": "homepage/images/a127affd53b7b3b8a2b78be1659072abbb54145783d3df57d1148a9d26d691fe.webp",
+      "vi": "Máy chủ Việt Nam",
+      "en": "Vietnam-based server",
+      "font": 19
+    }
+  ],
+  "storage": {
+    "assets": "huynhduykhanh1808-source/MiniDino-Assets",
+    "updates": "huynhduykhanh1808-source/MiniDino-Updates"
+  }
+}
